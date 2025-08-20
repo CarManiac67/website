@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarManiac</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" 
+     rel="stylesheet" 
+     integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">  
+     <link rel="stylesheet" href="style4.css">
+     <script type="text/javascript" src="darkmode4.js" defer></script> 
+</head>
+<body>
+     <div class="fade-screen">
+        <img src="https://64.media.tumblr.com/a8890e9d34e3591f6a30cb596de284a7/3b0163a7ad927317-e7/s500x750/7acdfeb9e81f3b89f122e6e667d0181140969438.pnj">
+      </div>
+        <!--navbar-->
+        <nav class="navbar fixed-top navbar-expand-lg navbar-light ">
+         <div class="container-fluid">
+            <a 
+            id="car" 
+         href="#"
+         class="navbar-brand me-auto">
+         <img 
+         class="d-inline-block"
+         src="https://64.media.tumblr.com/6c1b7bf9af1a176dd17e100fb3b1f547/3b0163a7ad927317-1b/s500x750/11a03d0d77fc6ac8f471d5ea6e89ad386dac0630.pnj"
+         width="50" height="50" />
+         CarManiac
+        </a> 
+        <button 
+        class="navbar-toggler pe-0"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar"
+        aria-label="Toggle navigation">
+        <span><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M120-680v-80h720v80H120Zm0 480v-80h720v80H120Zm0-240v-80h720v80H120Z"/></svg></span>
+    </button>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+        aria-labelledby="offcanvasNavbarLabel">
+         <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                <img 
+         class="d-inline-block"
+         src="https://64.media.tumblr.com/6c1b7bf9af1a176dd17e100fb3b1f547/3b0163a7ad927317-1b/s500x750/11a03d0d77fc6ac8f471d5ea6e89ad386dac0630.pnj"
+         width="70" height="70" />
+         CarManiac
+            </h5>
+        <button 
+        type="button"
+        data-bs-dismiss="offcanvas"
+        class="btn-close"
+        aria-label="Close">
+        </button> 
+        </div>
+           <div class="offcanvas-body">
+           <ul class="navbar-nav justify-content-start flex-grow-1 pe-3">
+            <li class="nav-item ms-2">
+                <a  href="index.html" class="nav-link mx-lg-2">
+                    Home
+                </a>
+            </li>
+
+            <li class="nav-item dropdown ms-2">
+                <a href="#" class="nav-link dropdown-toggle" 
+                id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false">
+                    Franquicias
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown"  id="franquiciasMenu">
+                   <a class="dropdown-item" href="History.html">Transformers</a>  
+                </div>
+            </li>
+           <li class="nav-item dropdown ms-2 active">
+                <a href="#" class="nav-link dropdown-toggle" 
+                id="navbarDropdown2" role="button" data-bs-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false">
+                    Tu taller
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <a class="dropdown-item" href="taller1.html">Crear</a>
+                  <a class="dropdown-item active" href="">Taller de pintura</a>  
+                </div>
+            </li> </ul>
+            <button class="btn border-0 me-4" id="theme-switch">
+               <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1F1F1FFF"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/></svg> 
+               <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1F1F1FFF"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/></svg>
+            </button>
+             <button class="btn btn-outline-success rounded-pill me-2 justify-content-end" 
+             type="button"
+             data-bs-toggle="modal"
+             data-bs-target="#miModal">
+                Contactanos</button>
+               
+        </nav>
+
+        <div class="container all-section mt-5 mb-5 justify-content-center ">
+            <div class="col pt-5 ">
+                <h3 class="pt-5" id="taller">Taller de hojalateria y pintura</h3> 
+                <div class="container">
+            <section class="tools-board">
+                 <div class="row">
+                    <label class="title">Shapes</label>
+                    <ul class="options">
+                        <li class="option tool" id="rectangle">
+                            <img src="icons/rectangle.svg" alt="">
+                            <span>Rectangle</span>
+                        </li>
+                         <li class="option tool" id="circle">
+                            <img src="icons/circle.svg" alt="">
+                            <span>Circle</span>
+                        </li>
+                         <li class="option tool" id="triangle">
+                            <img src="icons/triangle.svg " alt="">
+                            <span>Triangle</span>
+                        </li>
+                        <li class="option">
+                           <input type="checkbox" id="fill-color">
+                           <label for="fill-color">Fill color</label>
+                        </li>
+                    </ul>
+                </div>
+                <div class="row">
+                    <label class="title">Options</label>
+                    <ul class="options">
+                        <li class="option active tool" id="brush">
+                            <img src="icons/brush.svg" alt="">
+                            <span>Brush</span>
+                        </li>
+                         <li class="option tool" id="eraser">
+                            <img src="icons/eraser.svg" alt="">
+                            <span>Eraser</span>
+                        </li> 
+                        <li class="option">
+                           <input type="range" id="size-slider"min= "1" max="30" value="5" >
+                        </li>
+                    </ul>
+                </div>
+                <div class="row colors">
+                    <label class="title">Colors</label>
+                    <ul class="options">
+                        <li class="option"></li>
+                        <li class="option selected"></li>
+                        <li class="option"></li>
+                        <li class="option"></li>
+                        <li class="option">
+                             <input type="color" id="color-picker" value="#4A98F7">
+                        </li>
+                    </ul>
+                </div>
+                 <div class="row buttons">
+                    <button class="clear-canvas">Clear canvas</button>
+                    <button class="save-img">Save As Image</button>
+                </div>
+            </section>
+            <section class="drawing-board" >
+                <canvas></canvas>
+            </section>
+           </div>
+            </div>  
+        </div>
+
+        
+        <section class="ilustraciones">
+            <div class="container-fluid p-4">
+                 <h3 class="py-3">Ilustraciones</h3> 
+
+                    <div class="row g-4 justify-content-evenly">
+                        <div class="col-lg mb-2">
+                           <div class="card">
+                              <img src="https://64.media.tumblr.com/cb36a9b30a42239d95f1bd7ad400b3c7/28dd2bdebd3e62c9-3c/s1280x1920/ec9d70158489a5890fe4405b741a3916625e1f5b.pnj" alt="">
+                             <path
+                               d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"
+                                   ></path>
+                               </svg>
+                               <div class="card__content">
+                               <p class="card__title">Carro de GTA5</p>
+                               <p class="card__description">
+                                Hecho por @Jeimi_39
+                                                </p>
+                            </div>
+                           </div> 
+                        </div>
+                        <div class="col-lg mb-2">
+                           <div class="card">
+                             <img src="https://64.media.tumblr.com/292aa07370d894f32ee994cc52530081/28dd2bdebd3e62c9-03/s1280x1920/ad758160fd969b876d00a905aeb6a7b7d15478b2.pnj" alt="">
+                                   ></path>
+                               </svg>
+                               <div class="card__content">
+                               <p class="card__title">Parking in style</p>
+                               <p class="card__description">
+                                Hecho por @Toretto_tu_papa
+                                                </p>
+                            </div>
+                           </div> 
+                        </div>
+                        <div class="col-lg mb-2">
+                           <div class="card">
+                             <img src="https://64.media.tumblr.com/d2548de272ef7ccc66f5fa423da50977/28dd2bdebd3e62c9-a2/s1280x1920/8229b4095d39790f9dc7090c34c4145e495771c7.pnj" alt="">
+                             <path
+                               d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"
+                                   ></path>
+                               </svg>
+                               <div class="card__content">
+                               <p class="card__title">Rally competiton</p>
+                               <p class="card__description">
+                                Hecho por @Valepo_2904
+                                                </p>
+                            </div>
+                           </div> 
+                        </div>
+                        <div class="col-lg mb-2">
+                           <div class="card">
+                             <img src="https://64.media.tumblr.com/0da907f4bd54237411e9a157bf29cb59/28dd2bdebd3e62c9-3a/s1280x1920/f574e1e40d6a967aada03f2b9b634a46bc173911.pnj" alt="">
+                             <path
+                               d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"
+                                   ></path>
+                               </svg>
+                               <div class="card__content">
+                               <p class="card__title">Mazda RX-7</p>
+                               <p class="card__description">
+                                Hecho por @Mario
+                                                </p>
+                            </div>
+                           </div> 
+                        </div>
+                        <div class="col-lg mb-2">
+                           <div class="card">
+                             <img src="https://64.media.tumblr.com/e4e1e1ed240c40a70e4c59715d34707f/28dd2bdebd3e62c9-16/s1280x1920/9990382bb88f6c7a2bfef4a3ae3a00aefe72566e.pnj" alt="">
+                             <path
+                               d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"
+                                   ></path>
+                               </svg>
+                               <div class="card__content">
+                               <p class="card__title">Toyota corolla trueno AE86</p>
+                               <p class="card__description">
+                                 Hecho por @Latienda_detofu_fujiwara
+                                                </p>
+                            </div>
+                           </div> 
+                        </div>
+                         <div class="col-lg mb-2">
+                           <div class="card">
+                            <img src="https://64.media.tumblr.com/d36d1daa7929db18cc573f8114a6aa08/28dd2bdebd3e62c9-c7/s1280x1920/b7e5eabd2e43b283e30ed04a73b842634f7c0d38.pnj" alt="">
+                             <path
+                               d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"
+                                   ></path>
+                               </svg>
+                               <div class="card__content">
+                               <p class="card__title">Thinking in red</p>
+                               <p class="card__description">
+                                Hecho por @Amo_los_carros32
+                                                </p>
+                            </div>
+                           </div> 
+                        </div>
+                        <div class="col-lg mb-2">
+                           <div class="card">
+                            <img src="https://64.media.tumblr.com/48bac9731f66f0646b014374e2f5bc38/28dd2bdebd3e62c9-19/s1280x1920/3ad44d76856bfb2716ef536646ab26629a05f79b.pnj" alt="">
+                             <path
+                               d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"
+                                   ></path>
+                               </svg>
+                               <div class="card__content">
+                               <p class="card__title">Card competition</p>
+                               <p class="card__description">
+                                Hecho por @Franxo
+                                                </p>
+                            </div>
+                           </div> 
+                        </div>
+                        <div class="col-lg mb-2">
+                           <div class="card">
+                              <img src="https://64.media.tumblr.com/d2548de272ef7ccc66f5fa423da50977/28dd2bdebd3e62c9-a2/s1280x1920/8229b4095d39790f9dc7090c34c4145e495771c7.pnj" alt="">
+                             <path
+                               d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"
+                                   ></path>
+                               </svg>
+                               <div class="card__content">
+                               <p class="card__title">Rally blue</p>
+                               <p class="card__description">
+                              Hecho por @Freddy
+                                                </p>
+                            </div>
+                           </div> 
+                        </div>
+                    </div>
+            </div>
+        </section>
+
+           <div class="container" style="height: 500px;"></div>
+        <footer class="footer py-3">
+          <div class="container text-center ">
+            <img src="https://64.media.tumblr.com/a8890e9d34e3591f6a30cb596de284a7/3b0163a7ad927317-e7/s500x750/7acdfeb9e81f3b89f122e6e667d0181140969438.pnj"
+            style="max-width: 150px; height: 150px;">
+          </div>
+        </footer>
+
+        
+
+
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       <div class="modal fade" id="miModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" style="text-align: center;" id="exampleModalLabel">¿Quieres que agreguemos alguna de tus franquicias favoritas? <br> ¡Contactanos!</h5>
+      </div>
+      <div class="modal-body">
+          <form id="form">
+  <div class="form-group p-1">
+    <label for="exampleInputEmail1">Correo electronico</label>
+    <input type="email" class="form-control" id="InputEmail1" aria-describedby="emailHelp" placeholder="Ingresar correo">
+   <small id="errorEmail" class="text-danger"></small> 
+  </div>
+  <div class="form-group p-1">
+    <label for="exampleInputPassword1">Contraseña</label>
+    <input type="password" class="form-control" id="InputPassword1" placeholder="Contraseña">
+    <small id="errorPassword" class="text-danger"></small>
+  </div>
+  <div class="form-check pt-1">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label mt-3" for="exampleCheck1">Recordarme</label>
+  </div>
+  <button type="submit" class="btn btnS rounded-pill mt-3">Enviar</button>
+</form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btnC btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btnG btn-primary" data-bs-dismiss="modal">Guardar cambios</button>
+      </div>
+    </div>
+  </div>
+</div>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>

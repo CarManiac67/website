@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CarManiac</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" 
+     rel="stylesheet" 
+     integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">   
+     <link rel="stylesheet" href="style2.css">
+      <script type="text/javascript" src="darkmode2.js" defer></script>
+    </head>
+    
+    <body>
+         <div class="fade-screen">
+        <img src="https://64.media.tumblr.com/a8890e9d34e3591f6a30cb596de284a7/3b0163a7ad927317-e7/s500x750/7acdfeb9e81f3b89f122e6e667d0181140969438.pnj">
+      </div>
+        <!--navbar-->
+        <nav class="navbar fixed-top navbar-expand-lg navbar-light ">
+         <div class="container-fluid">
+            <a 
+            id="car" 
+         href="#"
+         class="navbar-brand me-auto">
+         <img 
+         class="d-inline-block"
+         src="https://64.media.tumblr.com/6c1b7bf9af1a176dd17e100fb3b1f547/3b0163a7ad927317-1b/s500x750/11a03d0d77fc6ac8f471d5ea6e89ad386dac0630.pnj"
+         width="50" height="50" />
+         CarManiac
+        </a> 
+        <button 
+        class="navbar-toggler pe-0"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar"
+        aria-label="Toggle navigation">
+        <span><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M120-680v-80h720v80H120Zm0 480v-80h720v80H120Zm0-240v-80h720v80H120Z"/></svg></span>
+    </button>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+        aria-labelledby="offcanvasNavbarLabel">
+         <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                <img 
+         class="d-inline-block"
+         src="https://64.media.tumblr.com/6c1b7bf9af1a176dd17e100fb3b1f547/3b0163a7ad927317-1b/s500x750/11a03d0d77fc6ac8f471d5ea6e89ad386dac0630.pnj"
+         width="70" height="70" />
+         CarManiac
+            </h5>
+        <button 
+        type="button"
+        data-bs-dismiss="offcanvas"
+        class="btn-close"
+        aria-label="Close">
+        </button> 
+        </div>
+           <div class="offcanvas-body">
+           <ul class="navbar-nav justify-content-start flex-grow-1 pe-3">
+            <li class="nav-item ms-2">
+                <a  href="index.html" class="nav-link mx-lg-2">
+                    Home
+                </a>
+            </li>
+            <li class="nav-item active">
+                <a id="home" href="History.html" class="nav-link mx-lg-2 active" aria-current="page">
+                    Personajes
+                </a>
+            </li>
+            <li class="nav-item dropdown ms-2">
+                <a href="#" class="nav-link dropdown-toggle" 
+                id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false">
+                    Franquicias
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown"  id="franquiciasMenu">
+                   <a class="dropdown-item active" href="#">Transformers</a>  
+                </div>
+            </li>
+           <li class="nav-item dropdown ms-2">
+                <a href="#" class="nav-link dropdown-toggle" 
+                id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false">
+                    Tu taller
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <a class="dropdown-item" href="taller1.html">Crear</a>
+                  <a class="dropdown-item" href="taller2.html">Taller de pintura</a>  
+                </div>
+            </li> </ul>
+            <button class="btn border-0 me-4" id="theme-switch">
+               <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1F1F1FFF"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/></svg> 
+               <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1F1F1FFF"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/></svg>
+            </button>
+             <button class="btn btn-outline-success rounded-pill me-2 justify-content-end" 
+             type="button"
+             data-bs-toggle="modal"
+             data-bs-target="#miModal">
+                Contactanos</button>
+               
+        </nav>
+        <!--end navbar-->
+        <main class="flex-fill">
+           <section class="hero-section justify-content">
+         <div class="container py-5">
+         <div class="row my-5 py-5">
+            <div class="col-lg-7 pt-5 ">
+              <h1 class="pt-3">Transformers robots in disguise</h1> 
+              <p>Transformers es una serie de películas producida y distribuida por Paramount Pictures, de acción y ciencia ficción estadounidense dirigidas por Michael Bay, y basada en los juguetes creados por Hasbro y Tomy</p>
+            </div>
+         </div>
+
+         </div>
+        </section>
+
+        <section class="new">
+            <div class="container py-3">
+                <div class="row py-5">
+                  <div class="col-lg-7 m-auto">
+                    <div class="row justify-content-center text-center">
+                        <h1 class="fw-bold">Personajes</h1>
+                    </div>
+                  </div>  
+                </div>
+            </div>
+        </section>
+         <section id="char" class="character">
+            <div class="container-fluid">
+             <div class="container character-container">
+              <div class="container bee-container">
+                <div class="row d-flex justify-content-center align-items-center">
+                    <div class="col-12 text-center align-self-center">
+                    <h3 class="pt-5 fw-bold">
+                        Bumblebee
+                    </h3>
+                    <p class="px-5" style="justify-content: center;">Bumblebee se caracteriza por ser distintos autos amarillos de la marca Chevrolet,
+                         rápidos que le permiten alcanzar sus objetivos o escapar de sus problemas.</p>
+                </div>
+                </div>
+              </div>
+                
+                
+        <div class="container pt-3">
+            <div class="row g-4 justify-content-evenly">
+                <div class="col-lg mb-2">
+                   <div class="card card-hover border-0" style="width: 20rem;">
+  <img src="https://64.media.tumblr.com/3630839c5ab59bcaa12ba48ad6d959dd/3b0163a7ad927317-4d/s1280x1920/d70a6e8a121c9547cf90a6494ab5bead991256dd.pnj" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-subtitle">Bumblebee The Movie</h5>
+    <h3 class="card-title text-white">Volkswagen Beetle G1</h3>
+    
+    <a href="#" 
+    class="btn"
+    type="button"
+    data-bs-toggle="modal"
+    data-bs-target="#vochoModal">Ver mas</a>
+  </div> 
+</div> 
+                </div>
+                <div class="col-lg mb-2">
+                   <div class="card card-hover border-0" style="width: 20rem;">
+  <img src="https://64.media.tumblr.com/4f8402fd565cf11b38b1ce557b2fe2ae/3b0163a7ad927317-6e/s1280x1920/5289b891bfae6f08f964d664c5b6e39dd0239731.pnj" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-subtitle">Transformers(2007)</h5>
+    <h3 class="card-title text-white">Camaro Z/28 de 1977</h3>
+    
+    <a href="#" 
+    class="btn"
+    type="button"
+    data-bs-toggle="modal"
+    data-bs-target="#77Modal">Ver mas</a>
+  </div>
+</div> 
+                </div>
+                <div class="col-lg mb-2">
+                   <div class="card card-hover border-0" style="width: 20rem;">
+  <img src="https://64.media.tumblr.com/d92ce42e8222c638b83e2c24b33f69c1/3b0163a7ad927317-1c/s1280x1920/c8b64707a418d79d16674997e54e4ccc0c5d3419.pnj" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-subtitle">Transformers(2007)</h5>
+    <h3 class="card-title text-white">Camaro Concept de 2007</h3>
+    
+    <a href="#" 
+    class="btn"
+    type="button"
+    data-bs-toggle="modal"
+    data-bs-target="#ss05Modal">Ver mas</a>
+  </div>
+</div> 
+                </div>
+                <div class="col-lg mb-2">
+                   <div class="card card-hover border-0" style="width: 20rem;">
+  <img src="https://64.media.tumblr.com/926337ba68e3197875f94c3cf9c96110/3b0163a7ad927317-6c/s1280x1920/641e78cf328906c5d1686eb068b6b6b12025b073.pnj" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-subtitle">Transformers: Revenge of the fallen</h5>
+    <h3 class="card-title text-white">Camaro Concept de 2009</h3>
+    
+    <a href="#" 
+    class="btn"
+    type="button"
+    data-bs-toggle="modal"
+    data-bs-target="#09Modal">Ver mas</a>
+  </div>
+</div> 
+                </div>       
+                <div class="col-lg mb-2">
+                   <div class="card card-hover border-0" style="width: 20rem;">
+  <img src="https://64.media.tumblr.com/9f4c7f96ec293f7cf5504702a7ac44e4/3b0163a7ad927317-8a/s1280x1920/f5b38c47d6ac9cd41a9e2e3713fc725885547279.pnj" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-subtitle">Transformers: Age of extinction</h5>
+    <h3 class="card-title text-white">Camaro ss de 1967</h3>
+    
+    <a href="#" 
+    class="btn"
+    type="button"
+    data-bs-toggle="modal"
+    data-bs-target="#ss67Modal">Ver mas</a>
+  </div>
+</div> 
+                </div>
+                <div class="col-lg mb-2">
+                   <div class="card card-hover border-0" style="width: 20rem;">
+  <img src="https://64.media.tumblr.com/d27f91a1b46ba7b7da1a532c68b00444/3b0163a7ad927317-ba/s1280x1920/e2b00aa4ad6b97519d2ec24a89906fbc39c09043.pnj" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-subtitle">Transformers: Age of extinction</h5>
+    <h3 class="card-title text-white">Camaro Concept de 2013</h3>
+    
+    <a href="#" 
+    class="btn"
+    type="button"
+    data-bs-toggle="modal"
+    data-bs-target="#13Modal">Ver mas</a>
+  </div>
+</div> 
+                </div>
+                <div class="col-lg mb-2">
+                   <div class="card card-hover border-0" style="width: 20rem;">
+  <img src="https://64.media.tumblr.com/33f1a05cf3ffe662679120502a992485/3b0163a7ad927317-71/s1280x1920/7a8af879c8122beb30f86cf82477d88b4bac877a.pnj" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-subtitle">Transformers: The last knight</h5>
+    <h3 class="card-title text-white">Camaro ZL1 de 2016</h3>
+    
+    <a href="#" 
+    class="btn btn-warning"
+    type="button"
+    data-bs-toggle="modal"
+    data-bs-target="#16Modal">Ver mas</a>
+  </div>
+</div> 
+                </div>
+                
+          </div>
+        </div>
+             </div>   
+            </div>
+         </section>
+        </main>
+
+         
+       
+          
+         <div class="modal fade" id="miModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" style="text-align: center;" id="exampleModalLabel">¿Quieres que agreguemos alguna de tus franquicias favoritas? <br> ¡Contactanos!</h5>
+      </div>
+      <div class="modal-body">
+          <form id="form">
+  <div class="form-group p-1">
+    <label for="exampleInputEmail1">Correo electronico</label>
+    <input type="email" class="form-control" id="InputEmail1" aria-describedby="emailHelp" placeholder="Ingresar correo">
+   <small id="errorEmail" class="text-danger"></small> 
+  </div>
+  <div class="form-group p-1">
+    <label for="exampleInputPassword1">Contraseña</label>
+    <input type="password" class="form-control" id="InputPassword1" placeholder="Contraseña">
+    <small id="errorPassword" class="text-danger"></small>
+  </div>
+  <div class="form-check pt-1">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label mt-3" for="exampleCheck1">Recordarme</label>
+  </div>
+  <button type="submit" class="btn btnS rounded-pill mt-3">Enviar</button>
+</form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btnC btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btnG btn-primary" data-bs-dismiss="modal">Guardar cambios</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+   <div id="modal-char">
+        <div class="modal fade" id="vochoModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel"><em>Vollkswagen Beetle G1</em></h5>
+        <button type="button" class="btn-close custom-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       <div class="container text-center">
+        <div class="col">
+          <img src="https://64.media.tumblr.com/9b6d0e995ac317afd49daf9f5291a35d/3b0163a7ad927317-b4/s1280x1920/de65164984e768160e6ededdf5ba78ab2b65d274.pnj" alt=""
+        width="290" height="170">
+        <p  style="text-align: justify;">
+        El personaje Bumblebee de Transformers es conocido por su forma de Volkswagen Escarabajo amarillo, especialmente en la serie animada original y en la línea de juguetes. 
+        Esta version de su modo alterno como el "Vocho" aparecio por primera vez en Transformers(2007) en forma de cameo, justo en la escena donde Sam
+        ve a Bee por primera vez. Este cameo fue una referencia a los inicios del personaje en la serie de television Transformers(1984) donde tambien era un escarabajo.
+        <br> No es hasta la pelicula Bumblebee: The Movie(2018) que volvemos a ver a este personaje ser reperesentado con este modelo de auto.
+       </p>
+       <h5 class=" fw-bold"  style="text-align: justify;"><em>Escenas</em></h5>
+        </div>
+        <div class="container-fluid">
+          <div class="ratio ratio-16x9">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/RuFd7DELPYc?si=g1MP61WnFF3388Qt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        
+       </div>
+        </div>
+       
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+    <div class="modal fade" id="77Modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content"
+
+    >
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel"><em>Camaro Z/28 del 77</em></h5>
+        <button type="button" class="btn-close custom-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       <div class="container text-center">
+        <div class="col">
+          <img src="https://64.media.tumblr.com/cb20d2e9a327cedfb987ec8858a83641/3b0163a7ad927317-82/s1280x1920/50b375e6766fe2432f44510631e94c1969b869af.pnj" alt=""
+        width="290" height="170">
+        <p  style="text-align: justify;">
+        El camaro Z/28 de 1977 es la primera introduccion que tenemos del personajde de Bumblebee en el universo cinematografico.
+        Este tiene su aparicion en Transformers(2007) cuando el protagonista Sam Witwicky va con su padre a comprar un carro de segunda, iniciando asi
+        lo que seria la historia que marcaria esta franquicia de peliculas.
+        <br>
+        <br>
+        Ademas, este carro tambien aparece en la pelicula Bumblebee: The Movie(2018), cuando Bumblebee decide dejar a su amiga Charlie,
+        transformandose del adorable "Vocho" a el muscle car.
+       </p>
+       <h5 class=" fw-bold"  style="text-align: justify;"><em>Escenas</em></h5>
+        </div>
+        <div class="container-fluid">
+          <div class="col">
+            <div class="ratio ratio-16x9 mb-3">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/PcWFyR6wMN8?si=NYLHBQ9t835P6KNQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="ratio ratio-16x9">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/_D7wmwDBHyU?si=hUmTr3THe5hl59C1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>       </div>
+          </div>
+       </div>
+        </div>
+       
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="ss05Modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content"
+    >
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel"><em>Camaro Concept de 2007</em></h5>
+        <button type="button" class="btn-close custom-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       <div class="container text-center">
+        <div class="col">
+          <img src="https://64.media.tumblr.com/5d805cbd4fbe469748478befba91519d/3b0163a7ad927317-dd/s1280x1920/40998b2aac601e3c641e571a92ef136b842ac225.pnj" alt=""
+        width="290" height="170">
+        <p  style="text-align: justify;">
+        En Transformers(2007) luego de que Sam y Mikaela se enteraran de la verdadera naturaleza de Bumblebee este decide cambiar del SS de 1977
+        a el carro con el que usualmente es mas identificado, el Camaro Concept de 2007.
+        <br>
+        <br>
+        La introducción del Camaro Concept por parte de GM en 2006 y su actualización en 2007 fue un precursor vital para la viabilidad del Camaro como Bumblebee.
+        En la primera película, en 2007, Bumblebee comienza su vida como el Camaro de 1977 y luego se presenta como el Camaro Concept de quinta generación construido en 2008 para GM por SSV, basado en un chasis Pontiac GTO.
+       </p>
+       <h5 class="fw-bold"  style="text-align: justify;"><em>Escenas</em></h5>
+        </div>
+        <div class="container-fluid">
+          <div class="ratio ratio-16x9">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/EGsUFzbQ7Zo?si=Y6m6ZV3PoNAYO71I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        
+       </div>
+        </div>
+       
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="09Modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content"
+    >
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel"><em>Camaro Concept de 2009</em></h5>
+        <button type="button" class="btn-close custom-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       <div class="container text-center">
+        <div class="col">
+          <img src="https://64.media.tumblr.com/070010a3b1df54a88e8f6c29a2c545b4/3b0163a7ad927317-75/s1280x1920/e1034bcbcf9749e7041a1a7a9d1253e1bd30736b.pnj" alt=""
+        width="290" height="170">
+        <p  style="text-align: justify;">
+        El primer Camaro interpretó a Bumblebee en la película original de Transformers en 2007. Esto ocurrió dos años antes de que saliera a la venta el modelo de quinta generación, por lo que el fabricante de automóviles construyó este Camaro como un prototipo único y funcional exclusivamente para la película. Posteriormente, 
+        se modificó para protagonizar la segunda película, Transformers: La Venganza de los Caídos, conocido como el Camaro Z/28 de 2009.
+        <br>
+        <br>
+        Aunque no es un Z28 de producción, se basa en el diseño del Camaro de quinta generación, que se lanzo en 2009 y fue modificado para parecerse 
+        a un Bumblebee de la primera película, con un esquema de pintura amarillo y rayas negras.Para Transformers: Dark of the Moon, Bumblebee es ahora un Camaro SS y sus cambios de color se actualizan de un amarillo vivo a un ámbar más complejo, adornado con rayas negras más gruesas. También tiene llantas y espejos laterales de color oscuro, 
+        y está adornado con un alerón trasero.
+       </p>
+       <h5 class="fw-bold"  style="text-align: justify;"><em>Escenas</em></h5>
+        </div>
+        <div class="container-fluid">
+          <div class="ratio ratio-16x9">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/yYJYKQwnM-A?si=Y6L7aq8W147WV8G6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        
+       </div>
+        </div>
+       
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="ss67Modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content"
+    >
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel"><em>Camaro SS de 1967</em></h5>
+        <button type="button" class="btn-close custom-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       <div class="container text-center">
+        <div class="col">
+          <img src="https://64.media.tumblr.com/bbc186d6d879f79978698cf54ef428ba/3b0163a7ad927317-56/s1280x1920/13eba4ff2b0f19ed7752aae1710c809652a0aa04.pnj" alt=""
+        width="290" height="170">
+        <p  style="text-align: justify;">
+        En Transformers 4, "La era de la extinción", Bumblebee se transforma en un Chevrolet Camaro SS 1967 altamente modificado, pero luego actualiza su apariencia a un modelo Camaro Concept de 2014.
+        En la serie de películas Transformers de Bay , la forma automotriz de Bumblebee siempre ha sido un Camaro, pero hasta ahora, nunca había sido un Camaro de primera generación.
+        <br>
+       </p>
+       <h5 class="fw-bold"  style="text-align: justify;"><em>Escenas</em></h5>
+        </div>
+        <div class="container-fluid">
+          <div class="ratio ratio-16x9">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/1Nkl28ggG2g?si=wdH5RixnddiJW4H6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        
+       </div>
+        </div>
+       
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="13Modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content"
+
+    >
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel"><em>Camaro Concept de 2013</em></h5>
+        <button type="button" class="btn-close custom-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       <div class="container text-center">
+        <div class="col">
+          <img src="https://64.media.tumblr.com/5e34b73319b1b5fe922ce0fa06c76276/3b0163a7ad927317-a6/s1280x1920/aeb8a6c2f75989996177dce88c6c0236ff106116.pnj" alt=""
+        width="290" height="170">
+        <p  style="text-align: justify;">
+        En Transformers: La era de la extinción , Chevrolet construyó el Camaro Bumblebee más agresivo, un Camaro Concept de 2013 preparado para 2014, con elegantes faros que 
+        anticipaban la apariencia del modelo de sexta generación. Las modificaciones realizadas le dan ese toque moderno y agresivo que se buscaba para el personaje.
+
+        <br>
+       </p>
+       <h5 class="fw-bold"  style="text-align: justify;"><em>Escenas</em></h5>
+        </div>
+        <div class="container-fluid">
+          <div class="ratio ratio-16x9">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/aJmu_tPc6Jo?si=oPBMAmNT_GEjjqek" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        
+       </div>
+        </div>
+       
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="16Modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content"
+    >
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel"><em>Camaro ZL1 de 2016</em></h5>
+        <button type="button" class="btn-close custom-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       <div class="container text-center">
+        <div class="col">
+          <img src="https://64.media.tumblr.com/de81d94f25cf32a1851a32dd72db72e2/3b0163a7ad927317-e6/s1280x1920/5deac649c371723c03234be2295cb3f62894b795.pnj" alt=""
+        width="290" height="170">
+        <p  style="text-align: justify;">
+        En La quinta entrega de la saga, "The Last Knight", presenta un Bumblebee basado en el Chevrolet Camaro ZL1 2016, con un diseño renovado y modificaciones como:
+        infló ligeramente sus guardabarros, recibió un afilado bómper delantero y redujo el tamaño de los espejos laterales. Además le añadieron salidas de aire más llamativas, 
+        y un alerón trasero modificado. Este auto es tan llamativo que comparandolo al ZL1 2016 original para normal a su lado.
+
+        <br>
+       </p>
+       <h5 class=" fw-bold"  style="text-align: justify;"><em>Escenas</em></h5>
+        </div>
+        <div class="container-fluid">
+          <div class="ratio ratio-16x9">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ukGVP8R_dcw?si=PevhdEqRY9d1a0O2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        
+       </div>
+        </div>
+       
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+   </div>
+
+
+
+    
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    </body>
+</html>
